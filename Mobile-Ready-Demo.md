@@ -18,4 +18,8 @@ Using Bootstrap, React.JS, and SASS, the website automatically restyles to fit t
 ### Desktop
 ### Mobile
 ## Log In
+### Desktop
+### Mobile
 ## Sign Up
+### Desktop
+### Mobile
