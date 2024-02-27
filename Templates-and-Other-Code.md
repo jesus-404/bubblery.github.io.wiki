@@ -20,7 +20,7 @@ Given the code snippet above, we first import the object "GiftCardItems" contain
 
 Note: No website design templates were used. Only inspirations from Starbucks, Jamba Juice, and Sharetea.
 # Links 
-[1] “Conditional Rendering – React,” react.dev. https://react.dev/learn/conditional-rendering (accessed Feb. 26, 2024).
+[1] “Rendering Lists – React,” react.dev. https://react.dev/learn/rendering-lists (accessed Feb. 26, 2024).
 
 [2] “Cards | React Bootstrap,” react-bootstrap.netlify.app. https://react-bootstrap.netlify.app/docs/components/cards (accessed Feb. 26, 2024).
 ‌
