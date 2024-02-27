@@ -19,6 +19,8 @@ const GiftCards = GiftCardItems.map( ({img, title, key}) => {
 Given the code snippet above, we first import the object "GiftCardItems" containing data of each Gift Card. By iterating over it using map(), we can destructure[[1]](#Links) the data into its elements of "img", "title", and "key" to be used by the pre-built card[[2]](#Links) from Bootstrap. Each iteration of the object will be then stored in the variable GiftCards making it a dynamic template with only its image, title, and description fields changed meanwhile keeping the same style and layout. This type of dynamic template is used throughout the website as many components use the same template style and layout.
 
 Note: No website design templates were used. Only inspirations from Starbucks, Jamba Juice, and Sharetea.
+
+The website used to generate and pick color palette: [https://mycolor.space/gradient](https://mycolor.space/gradient)
 # Links 
 [1] “Rendering Lists – React,” react.dev. https://react.dev/learn/rendering-lists (accessed Feb. 26, 2024).
 
