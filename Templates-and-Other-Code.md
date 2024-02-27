@@ -17,6 +17,9 @@ const GiftCards = GiftCardItems.map( ({img, title, key}) => {
   )
 })
 ```
-Given the code snippet above, we first import the object "GiftCardItems" containing data of each Gift Card. By iterating over it using map(), we can destructure the data into its elements of "img", "title", and "key" to be used by the pre-built card from bootstrap. Each iteration of the object will be then stored in the variable GiftCards making it a dynamic template with only its image, title, and description fields changed meanwhile keeping the same style and layout. This type of dynamic template is used throught the website as many components use the same template style and layout.
+Given the code snippet above, we first import the object "GiftCardItems" containing data of each Gift Card. By iterating over it using map(), we can destructure[[1]](#Links) the data into its elements of "img", "title", and "key" to be used by the pre-built card from Bootstrap[[2]](#Links). Each iteration of the object will be then stored in the variable GiftCards making it a dynamic template with only its image, title, and description fields changed meanwhile keeping the same style and layout. This type of dynamic template is used throughout the website as many components use the same template style and layout.
 # Links 
-# Links
+[1] “Conditional Rendering – React,” react.dev. https://react.dev/learn/conditional-rendering (accessed Feb. 26, 2024).
+
+[2] “Cards | React Bootstrap,” react-bootstrap.netlify.app. https://react-bootstrap.netlify.app/docs/components/cards (accessed Feb. 26, 2024).
+‌
