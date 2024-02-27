@@ -20,9 +20,16 @@ Given the code snippet above, we first import the object "GiftCardItems" contain
 
 Note: No website design templates were used. Only inspirations from Starbucks, Jamba Juice, and Sharetea.
 
-The website used to generate and pick color palette: [https://mycolor.space/gradient](https://mycolor.space/gradient)
+Further developing the website, I used three outside sources such as ColorSpace[[3]](#Links) to generate a color palette, Gradient Backgrounds[[4]](#Links) for stylistic gradients, and CSS Scan[[5]](#Links) for box shadows.
 # Links 
 [1] “Rendering Lists – React,” react.dev. https://react.dev/learn/rendering-lists (accessed Feb. 26, 2024).
 
 [2] “Cards | React Bootstrap,” react-bootstrap.netlify.app. https://react-bootstrap.netlify.app/docs/components/cards (accessed Feb. 26, 2024).
+
+[3]“ColorSpace - CSS Gradient Color Generator,” Mycolor.space, 2024. https://mycolor.space/gradient (accessed Feb. 27, 2024).
+
+[4]“Gradient Backgrounds – 🌈 The Best Gradient Sites All in One Place,” CSS Gradient. https://cssgradient.io/gradient-backgrounds/
+
+[5]“Beautiful CSS box-shadow examples - CSS Scan,” getcssscan.com. https://getcssscan.com/css-box-shadow-examples
+‌
 ‌
